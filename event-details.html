@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Event Details</title>
+    <link rel="icon" type="image/png" href="assets/images/logonmu.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/CSS/styles.css">
+</head>
+<body>
+
+<div class="container py-5">
+  <div class="card p-3" style="background:#101421;color:#fff">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <img id="detailImage" src="" alt="event image" style="width:100%;height:320px;object-fit:cover;border-radius:8px;">
+      </div>
+      <div class="col-md-6">
+        <h2 id="detailName"></h2>
+        <p id="detailDatetime"></p>
+        <p id="detailLocation"></p>
+        <p><strong>Type:</strong> <span id="detailType"></span></p>
+        <p><strong>Audience:</strong> <span id="detailAudience"></span></p>
+        <p><strong>Resources:</strong> <span id="detailResources"></span></p>
+        <hr style="border-color:#2b2f3a">
+        <p id="detailDescription"></p>
+        <div class="mt-3">
+          <a href="history.html" class="btn btn-outline-secondary">Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function formatDate(datetimeStr) {
+    if (!datetimeStr) return '';
+    const dt = new Date(datetimeStr);
+    return dt.toLocaleString();
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const id = localStorage.getItem('selectedEventId');
+    const events = JSON.parse(localStorage.getItem('sarEvents') || '[]');
+    const ev = events.find(x => x.id === id) || null;
+
+    if (!ev) {
+      document.body.innerHTML = '<p class="p-5 text-white">Event not found. <a href="history.html">Back to history</a></p>';
+      return;
+    }
+
+    document.getElementById('detailImage').src = ev.image || 'assets/images/default-event.png';
+    document.getElementById('detailName').textContent = ev.name;
+    document.getElementById('detailDatetime').textContent = '📅 ' + formatDate(ev.datetime);
+    document.getElementById('detailLocation').textContent = '📍 ' + (ev.location || '');
+    document.getElementById('detailType').textContent = ev.type || '';
+    document.getElementById('detailAudience').textContent = ev.audience || '';
+    document.getElementById('detailResources').textContent = (ev.resources || []).join(', ');
+    document.getElementById('detailDescription').textContent = ev.description || '';
+  });
+</script>
+
+</body>
+</html>

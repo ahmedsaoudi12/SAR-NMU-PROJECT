@@ -1,0 +1,433 @@
+/* ============ GLOBAL ============ */
+body {
+    background-color: #0d1224;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+}
+/* ===================================HOME PAGE============================================================ */
+
+/* ============ NAVBAR ============ */
+.navbar {
+    background-color: #0d1224;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.logo-img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+.nav-link {
+    color: #ccc !important;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+/* LOGIN & REGISTER BUTTONS */
+.auth-btn {
+    margin-left: 10px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-login {
+    border: 1px solid #4b6cff;
+    color: #4b6cff;
+}
+
+.btn-login:hover {
+    background-color: #4b6cff;
+    color: #fff;
+}
+
+.btn-register {
+    background-color: #4b6cff;
+    color: #fff;
+}
+
+.btn-register:hover {
+    opacity: .9;
+    color: #fff;
+}
+
+/* ============ HERO SECTION ============ */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: radial-gradient(circle at center, #132857, #0d1224 70%);
+    border-radius: 16px;
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* ============ FEATURES ============ */
+.feature-card {
+    background-color: #11172f;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ============ EVENTS ============ */
+.event-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;   
+  height: 100%;     
+  width: 360px;      
+   
+}
+
+.event-card img {
+  transition: all 0.3s ease; 
+  width: 100%;
+  height: 220px;               
+  object-fit: cover;           
+}
+
+.event-card:hover img {
+  transform: scale(1.05);
+}
+
+.event-card:hover {
+  transform: translateY(-8px);   
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ============ FOOTER ============ */
+footer {
+    background-color: #0d1224;
+    color: #d5d5d5;
+    padding: 60px 0 30px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer h5, footer h6 {
+    color: #fff;
+}
+
+
+
+/* =================LOGIN================================= */
+.login-card  {
+    width: 400px;
+    background: rgba(20, 25, 50, 0.6);
+    border: 1px solid #263167;
+    box-shadow: 0 0 25px rgba(0, 102, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.input-group-text {
+    border-radius: 8px 0 0 8px ;
+
+}
+
+.form-control {
+    border-radius: 0 8px 8px 0 ;
+}
+
+.form-control::placeholder {
+    color: #5c678b ;
+}
+
+.btn-primary {
+    background: #263167;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #1434c7;
+}
+.login_icon {
+   
+    color: #9ba4c0 ;
+    
+}
+/*=================REGISTER================================= */
+/* Card Style */
+.register-card {
+    width: 450px;
+    
+     border: 1px solid #263167;
+     box-shadow: 0 0 25px rgba(0, 102, 255, 0.3);
+    border-radius: 15px;
+     backdrop-filter: blur(10px);
+}
+
+/* Inputs Style */
+.custom-input {
+    background: #13182b;
+    border: 1px solid #2a3253;
+    color: #d1d5e0;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.custom-input::placeholder {
+    color: #6e7796;
+}
+
+.custom-input:focus {
+    background: #13182b;
+    color: white;
+    border-color: #497bff;
+    box-shadow: 0 0 10px rgba(73, 123, 255, 0.3);
+}
+
+/* Eye icon position */
+.password-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777f9d;
+    cursor: pointer;
+}
+
+/* Register Button */
+.register-btn {
+    background: #1459ff;
+    border: none;
+    height: 50px;
+}
+
+.register-btn:hover {
+    background: #0039d4;
+}
+
+
+/* =================BOOK EVENT================= */
+
+
+/* Section background matches home page */
+/* #book-event {
+    background: #0d1117;
+} */
+
+/* Card inside */
+.booking-card {
+    background: #161b22;
+    border-radius: 15px;
+    border: 1px solid #1f6feb;
+    box-shadow: 0px 0px 25px rgba(31, 111, 235, 0.1);
+}
+
+/* Inputs style */
+.custom-input {
+    border: 1px solid #1f6feb;
+    background: #0d1117;
+   color: white; 
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.custom-input::placeholder {
+    color: #6c757d;
+}
+
+.custom-input:focus {
+    background: #0d1117 !important;   
+    color: #fff !important;
+    border: 1px solid #1f6feb !important;
+    box-shadow: none !important;     
+}
+
+/* Checkbox labels */
+.checkbox-row label {
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+/* Buttons */
+.submit-btn {
+    background: #009dff;
+    border: none;
+    font-weight: 600;
+}
+
+.submit-btn:hover {
+    background: #00b7ff;
+}
+
+.btn-outline-secondary {
+    border-color: #6c757d;
+    color: #fff;
+}
+
+.btn-outline-secondary:hover {
+    background: #6c757d;
+    color: #000;
+}
+
+
+
+/* History */
+
+.search-input {
+    background-color: #11162f;
+    border: none;
+    color: #fff;
+}
+
+.search-input::placeholder {
+    color: #bbb;
+}
+
+/* Pagination */
+.page-link {
+    background-color: #11162f;
+    color: white;
+    border: none;
+}
+
+.page-item.active .page-link {
+    background-color: #19aaff;
+    color: #000;
+}
+
+/* Contact */
+
+/* Card Wrapper */
+.contact-wrapper {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+}
+
+/* Inputs */
+.contact-input {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.contact-input::placeholder {
+    color: #8aa0c3;
+}
+
+/* Icons */
+.contact-info-item .icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.07);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #8cb8ff;
+}
+
+/* Button */
+.send-btn {
+    background: #2f7cff;
+    border: none;
+    padding: 10px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #1d64e1;
+}
+
+.contact-input:focus {
+    background: rgba(255, 255, 255, 0.03) !important;
+    border-color: #3f7cff !important;  
+    box-shadow: none !important;
+    color: #fff !important;
+}
+
+/* calendar page */
+
+/* Container */
+.calendar-container {
+    max-width: 900px;
+}
+
+/* Month navigation */
+.nav-btn {
+    background: #0c1228;
+    color: #b0ffcd;
+    border-radius: 10px;
+    padding: 5px 12px;
+}
+
+/* Grid */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+}
+
+/* Days */
+.calendar-day {
+    background: #0b1024;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 14px;
+    min-height: 90px;
+    padding: 10px;
+    color: #fff;
+    font-weight: 500;
+    position: relative;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.calendar-day:hover {
+    border: 1px solid #2fff5a;
+    box-shadow: 
+        0 0 10px rgba(47,255,90,0.6),
+        inset 0 0 5px rgba(47,255,90,0.3);
+    transform: scale(1.03);
+}
+
+/* Active Day */
+.calendar-day.active {
+    border: 2px solid #2fff5a;
+    box-shadow: 0 0 14px rgba(47,255,90,0.7);
+}
+
+/* Event styles */
+.event {
+    background: #102825;
+}
+
+.event-badge {
+    margin-top: 8px;
+    display: inline-block;
+    background: #7dd3fc;
+    color: #001b29;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Empty Cells */
+.empty {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    pointer-events: none;
+}

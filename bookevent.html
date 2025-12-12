@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SAR | Book Event</title>
+    <link rel="icon" type="image/png" href="assets/images/logonmu.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/CSS/styles.css">
+  <style>
+   
+    .img-preview {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #0f1724;
+      display:block;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold d-flex align-items-center" href="#">
+      <img src="assets/images/logonmu.png" alt="SAR Logo" class="logo-img me-2"> SAR
+    </a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="bookevent.html">Book Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="calendar.html">Calendar</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="login.html" class="btn auth-btn btn-login">Login</a>
+      <a href="register.html" class="btn auth-btn btn-register">Register</a>
+    </div>
+  </div>
+</nav>
+
+<!-- BOOK EVENT -->
+<section id="book-event" class="py-5">
+  <div class="container">
+    <h1 class="fw-bold text-white">Book a New Event</h1>
+    <p class="text-secondary mb-4">Fill in the details below to submit your event request for approval.</p>
+
+    <div class="booking-card p-4">
+      <!-- added id="eventForm" -->
+      <form id="eventForm" enctype="multipart/form-data">
+
+        <div class="row">
+
+          <!-- Event Name -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-marker"></i> Event Name</label>
+            <input id="eventName" type="text" class="form-control custom-input" placeholder="Enter the title of your event" required>
+          </div>
+
+          <!-- Target Audience -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-users"></i> Target Audience</label>
+            <select id="eventAudience" class="form-select custom-input" required>
+              <option value="">Select target audience</option>
+              <option>Freshmen</option>
+              <option>All Students</option>
+              <option>Graduates</option>
+            </select>
+          </div>
+
+          <!-- Event Type -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-shapes"></i> Event Type</label>
+            <select id="eventType" class="form-select custom-input" required>
+              <option value="">Select an event category</option>
+              <option>Workshop</option>
+              <option>Seminar</option>
+              <option>Competition</option>
+              <option>Conference</option>
+            </select>
+          </div>
+
+          <!-- Needed Resources -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-wrench"></i> Needed Resources</label>
+            <div class="d-flex gap-3 mt-2 checkbox-row">
+              <label><input class="resource-checkbox" type="checkbox" value="Projector"> Projector</label>
+              <label><input class="resource-checkbox" type="checkbox" value="Speakers" checked> Speakers</label>
+              <label><input class="resource-checkbox" type="checkbox" value="Whiteboard"> Whiteboard</label>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-location-dot"></i> Location</label>
+            <input id="eventLocation" type="text" class="form-control custom-input" placeholder="Enter the venue or room number" required>
+          </div>
+
+          <!-- Date & Time -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-clock"></i> Date & Time</label>
+            <input id="eventDateTime" type="datetime-local" class="form-control custom-input" required>
+          </div>
+
+          <!-- Image upload -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-image"></i> Event Image</label>
+            <input id="eventImage" type="file" accept="image/*" class="form-control custom-input">
+            <small class="text-secondary">Optional. Max ~2MB recommended.</small>
+          </div>
+
+          <!-- preview -->
+          <div class="col-md-6 mb-4">
+            <label class="form-label text-white fw-bold">Preview</label>
+            <img id="imagePreview" class="img-preview" src="" alt="Image preview" style="display:none;">
+          </div>
+
+          <!-- Description -->
+          <div class="col-12 mb-4">
+            <label class="form-label text-white fw-bold"><i class="fa-solid fa-file-lines"></i> Event Description</label>
+            <textarea id="eventDescription" class="form-control custom-input" rows="4" placeholder="Provide a detailed summary of the event." required></textarea>
+          </div>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex justify-content-end gap-3 mt-3">
+          <button id="cancelBtn" type="button" class="btn btn-outline-secondary px-4">Cancel</button>
+          <button type="submit" class="btn btn-primary px-4 submit-btn">Submit Request</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold"><img src="assets/images/logonmu.png" alt="SAR Logo" class="logo-img me-2"> SAR</h5>
+                <p> New Mansoura University</p>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <h6 class="fw-bold">Quick Links</h6>
+                <a href="#">Home</a><br>
+                <a href="#">Register</a><br>
+                <a href="#">Calendar</a>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <h6 class="fw-bold">Contact</h6>
+                <a href="#">Contact Us</a><br>
+                <a href="#">Support</a>
+            </div>
+<div class="col-md-2 mb-4">
+    <h6 class="fw-bold">Follow Us</h6>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com" target="_blank">
+        <i class="fa-brands fa-facebook fs-4 me-3"></i>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com" target="_blank">
+        <i class="fa-brands fa-instagram fs-4 me-3"></i>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com" target="_blank">
+        <i class="fa-brands fa-linkedin fs-4"></i>
+    </a>
+</div>
+
+
+        </div>
+
+        <div class="text-center mt-4">
+            © 2025 NMU Student Activities Repository. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="assets/JS/book-event.js"></script>
+
+</body>
+</html>

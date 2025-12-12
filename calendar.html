@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAR | Event Calendar</title>
+      <link rel="icon" type="image/png" href="assets/images/logonmu.png">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assets/CSS/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+       <a class="navbar-brand text-white fw-bold d-flex align-items-center" href="#">
+        <img src="assets/images/logonmu.png" alt="SAR Logo" class="logo-img me-2"> SAR
+       </a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="bookevent.html">Book Event</a></li>
+                <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+                <li class="nav-item"><a class="nav-link" href="calendar.html">Calendar</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="login.html" class="btn auth-btn btn-login">Login</a>
+            <a href="register.html" class="btn auth-btn btn-register">Register</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Calendar Container -->
+<div class="container py-5 calendar-container">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h3 class="text-white">Event Calendar</h3>
+    <div class="month-nav">
+      <button id="prevMonth" class="btn nav-btn">&lt;</button>
+      <span id="monthYear" class="text-success fw-semibold mx-2"></span>
+      <button id="nextMonth" class="btn nav-btn">&gt;</button>
+    </div>
+  </div>
+
+  <!-- Days Header -->
+  <div class="row text-center text-secondary mb-2" id="daysHeader"></div>
+
+  <!-- Calendar Grid -->
+  <div class="calendar-grid" id="calendarGrid"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <h5 class="fw-bold"><img src="assets/images/logonmu.png" alt="SAR Logo" class="logo-img me-2"> SAR</h5>
+                <p> New Mansoura University</p>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <h6 class="fw-bold">Quick Links</h6>
+                <a href="#">Home</a><br>
+                <a href="#">Register</a><br>
+                <a href="#">Calendar</a>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <h6 class="fw-bold">Contact</h6>
+                <a href="#">Contact Us</a><br>
+                <a href="#">Support</a>
+            </div>
+
+            <div class="col-md-2 mb-4">
+                <h6 class="fw-bold">Follow Us</h6>
+                <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook fs-4 me-3"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram fs-4 me-3"></i></a>
+                <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin fs-4"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            © 2025 NMU Student Activities Repository. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/calendar.js"></script>
+
+</body>
+</html>
